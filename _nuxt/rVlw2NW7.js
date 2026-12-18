@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e={alice:[160,240],book:[800,532],camera:[800,533],camp:[800,533],cat:[800,550],coffee:[800,533],design:[800,1e3],desk:[800,533],hike:[800,534],kai:[160,240],lake:[800,533],leo:[160,240],lin:[160,240],me:[160,160],mori:[160,200],mount:[800,533],raw:[720,1290],ridge:[800,533],sun:[800,533],yang:[160,240]};export{e as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{At as e,R as t,V as n,ut as r}from"#entry";import{t as i}from"./Bus5wFLz.js";import{b as a}from"./JptW7KTf.js";var o={__name:`[board]`,setup(o){let s=t();if(!a.some(e=>e.id===s.params.board))throw n({statusCode:404,statusMessage:`Board not found`});return(t,n)=>(e(),r(i))}};export{o as default};

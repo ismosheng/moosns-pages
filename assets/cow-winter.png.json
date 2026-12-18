@@ -1,0 +1,6 @@
+{
+  "method": "Built-in image_gen.imagegen",
+  "reference": "demos/banner/assets/moosns-cow.png, previously generated from user reference",
+  "transparent_background": true,
+  "prompt": "Reference image is CHARACTER IDENTITY ONLY. Create ONE isolated full-body anthropomorphic chubby cow mascot, viewed from BEHIND, back facing viewer, with its head turned just a little toward the left (only a sliver of cheek, not a frontal face). Recognizable oversized black and white cow head, little cream horns, wide ears, stocky short proportions. Wearing a bulky BLACK HOODED PUFFER JACKET with both hands in pockets, dark pants and small boots. Hood sits on shoulders, ears and horns uncovered. Quietly watching a snowy landscape. STYLE CHANGE: beautiful 2D hand-painted anime background illustration style, visible soft painterly brushwork, crisp designed silhouette, subtle blue-violet snow reflected in jacket, soft warm sunlight along left edge. NOT photorealistic, NOT 3D plastic, NOT vector geometric. Match a richly painted pastel Japanese winter forest banner. Full character from horns to boots, narrow safe transparent margins. Transparent alpha background, no snow ground, no scenery, no objects, no text, no watermark. Character should have charming goofy confidence but is primarily a cozy back-view silhouette. One character only."
+}

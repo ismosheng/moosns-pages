@@ -1,0 +1,14 @@
+{
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "file": "cow-footer-lean-v3.png",
+      "prompt": "Create ONE panoramic transparent footer mascot strip, wide aspect ratio 5:1. Use the reference image ONLY for the stern meme-cow identity and 3D matte style. SIX BLACK-AND-WHITE COWS, ALL LYING OR LEANING BEHIND AN INVISIBLE HORIZONTAL FOOTER EDGE, HEADS AND FOREPAWS ONLY. Absolutely NO full bodies, NO standing, NO visible legs or feet, NO grass, NO ground, NO flowers, NO ledge, NO scene. They must look like a row of animals resting their chins and paws on the top edge of a web footer. Same large cream muzzle, narrowed small eyes and expressive thick eyebrows as reference, but relaxed amusing deadpan expressions rather than threatening. Short cream horns and black patches. Slight varied head heights, evenly spaced separate silhouettes with small gaps. Left to right: cheek resting on one forepaw; chin resting flat on two paws with sleepy eyes; head slightly tilted, both paws hanging over invisible edge; puffer jacket collar and head looking sideways with both hands folded on edge; lying with head on crossed forearms; cheek propped on one hand looking at viewer. ONLY tiny glimpses of shoulders or jacket cuffs, with every torso hidden below the invisible edge. Paws all sit along same baseline near bottom of image. Full horns fit in frame. Charming, calm, humorous, soft 3D cartoon rendering, simple chunky shapes. Transparent background everywhere outside characters including gaps. Minimal top and bottom transparent padding. No words, logos, border, shadows on any background."
+    },
+    {
+      "file": "footer-grass-flowers.png",
+      "prompt": "Create ONE independent transparent botanical decorative strip for a website footer, wide panoramic aspect ratio about 6:1. A very LOW THIN fringe of fresh short meadow grass with a few tiny white daisies with pale yellow centers and a few tiny soft blue wildflowers, grouped in irregular airy clusters. Soft stylized 3D matte clay rendering with natural gentle daylight, clean silhouettes, subtle grass blade detail. Grass occupies only the lower quarter of the canvas; highest flowers never exceed one third of canvas height. Plenty of empty transparent space ABOVE. The bottom of the grass ends along one common horizontal line. Sparse gentle edge, NOT a large lawn, NOT a grassy landscape, NO soil, NO rectangle of ground, NO background, NO sky, NO animals, NO cows, NO rocks, NO lettering, NO border, NO glow. Transparent background including spaces among blades. Restrained sage and fresh green colors, not neon. This is a standalone foreground overlay to layer in front of separate cow mascots with CSS, so keep plants low enough not to cover cow faces."
+    }
+  ],
+  "composition": "Two independent transparent source images layered with Tailwind utilities in CommunityFooter.vue. Cows behind, grass foreground. Positions and sizes use CSS design tokens."
+}

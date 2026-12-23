@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{Bt as e,Fn as t,Lr as n,Tr as r,Xr as i,gn as a,or as o,pr as s}from"#entry";import{t as c}from"./1-OQYOaL.js";var l=s({__name:`index`,async setup(s){let l,u,{data:d,error:f,refresh:p}=([l,u]=n(async()=>t(`forum-public-boards`,async()=>a.parse(await e(`/api/v1/boards`)))),l=await l,u(),l);return(e,t)=>(r(),o(c,{items:i(d)?.items??[],failed:!!i(f),onRetry:t[0]||=e=>i(p)()},null,8,[`items`,`failed`]))}});export{l as default};

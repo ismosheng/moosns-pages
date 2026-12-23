@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Tr as e,ar as t,cr as n}from"#entry";function r(r,i){return e(),n(`svg`,{xmlns:`http://www.w3.org/2000/svg`,fill:`none`,viewBox:`0 0 24 24`},[t(`path`,{stroke:`currentColor`,"stroke-linecap":`round`,"stroke-linejoin":`round`,"stroke-miterlimit":`10`,"stroke-width":`1.5`,d:`M9.57 5.93 3.5 12l6.07 6.07M20.5 12H3.67`})])}export{r as t};
